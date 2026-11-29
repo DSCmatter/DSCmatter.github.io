@@ -151,6 +151,11 @@ ninja.data = [{
           description: "MCP policy gateway and independent OWASP red-team security benchmark for AI agent tool calls",
           section: "Projects",handler: () => {
               window.location.href = "/projects/agentic_firewall/";
+            },},{id: "projects-contextlock",
+          title: 'ContextLock',
+          description: "An open-source CLI that scans coding agent configuration and catches unreviewed changes in pull requests",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/contextlock/";
             },},{id: "projects-dry-fruit-grade-classification",
           title: 'Dry Fruit Grade Classification',
           description: "A deep learning model to classify images of dry fruits (such as almonds and cashews) into different quality grades (for example, Grade A and Grade B).",
