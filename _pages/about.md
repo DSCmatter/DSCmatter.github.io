@@ -35,4 +35,5 @@ My work focuses on making AI agents dependable:
 - Tracing agent failures back to recorded evidence ([Agent-Causality]({{ '/projects/agent-causality/' | relative_url }}))
 - Grouping recurring failures from session replay and telemetry ([Vigil]({{ '/projects/vigil/' | relative_url }}))
 - Restricting what agents and MCP servers can reach ([Agentic Firewall]({{ '/projects/agentic_firewall/' | relative_url }}))
+- Detecting changes to the configuration and instructions coding agents load ([ContextLock]({{ '/projects/contextlock/' | relative_url }}))
 - Checking claims against retrieved evidence ([VeriFact]({{ '/projects/verifact/' | relative_url }}))

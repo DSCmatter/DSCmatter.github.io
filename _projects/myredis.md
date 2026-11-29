@@ -3,7 +3,7 @@ layout: page
 title: MyRedis
 description: A Redis clone implementation built from scratch in Go
 img: assets/img/redis22.png
-importance: 1
+importance: 2
 category: work
 github: https://github.com/DSCmatter/MyRedis
 ---
